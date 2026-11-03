@@ -18,6 +18,10 @@ h2 { font-size: 2.5rem; margin-bottom: 1.5rem; text-align: center; }
 .content-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
 .rating-box { background: #f0f0f0; padding: 2rem; border-radius: 8px; text-align: center; }
 .calendar-placeholder { background: #eee; padding: 2rem; border-radius: 8px; text-align: center; margin: 2rem 0; }
+.contact-section { text-align: center; }
+.contact-info { margin-top: 1.5rem; }
+.contact-info a { color: #c9a227; text-decoration: none; font-weight: 500; }
+.contact-info a:hover { text-decoration: underline; }
 footer { background: #1a1a1a; color: white; text-align: center; padding: 2rem; }
 .note { font-size: 0.9rem; color: #666; text-align: center; margin-top: 1rem; }
 @media (max-width: 768px) { .content-grid { grid-template-columns: 1fr; } .hero-content h1 { font-size: 2rem; } nav ul { gap: 1rem; } }
