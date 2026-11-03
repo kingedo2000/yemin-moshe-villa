@@ -5,7 +5,7 @@ nav { display: flex; justify-content: space-between; align-items: center; max-wi
 .logo { font-size: 1.5rem; font-weight: bold; }
 nav ul { display: flex; list-style: none; gap: 2rem; }
 nav a { color: white; text-decoration: none; }
-.hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://www.thejerusalemguide.com/wp-content/uploads/2023/06/Yemin-Moshe-Old-City-View.jpg') center/cover; height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+.hero { background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://a0.muscache.com/im/pictures/miso/Hosting-675963986514842198/original/7374b05c-37eb-4f91-8775-8959a3c51d1d.jpeg') center/cover no-repeat; height: 90vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
 .hero-content h1 { font-size: 3rem; margin-bottom: 1rem; }
 .cta-button { display: inline-block; background: #c9a227; color: black; padding: 1rem 2rem; text-decoration: none; border-radius: 4px; font-weight: bold; margin-top: 1rem; }
 .cta-button.large { font-size: 1.2rem; padding: 1.2rem 2.5rem; }
