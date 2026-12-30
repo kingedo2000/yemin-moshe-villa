@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//Airbnb Inc//Hosting Calendar 1.0.0//EN
+CALSCALE:GREGORIAN
+VERSION:2.0
+BEGIN:VEVENT
+DTEND;VALUE=DATE:20260315
+DTSTART;VALUE=DATE:20260310
+UID:airbnb-reserved-001@airbnb.com
+SUMMARY:Reserved
+DESCRIPTION:Reservation URL: https://www.airbnb.com/reservation/itinerary
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260402
+UID:airbnb-blocked-002@airbnb.com
+SUMMARY:Airbnb (Not available)
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+UID:airbnb-folded-003@airbnb.com
+SUMMARY:Reserved - 
+  extra folded line that should be ignored for occupancy
+END:VEVENT
+END:VCALENDAR
