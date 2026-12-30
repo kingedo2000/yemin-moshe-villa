@@ -16,7 +16,7 @@ The previous site was a static HTML deploy. After this pull request is merged, t
 6. Add the environment variables below for Production and Preview.
 7. Confirm the production domain is `www.yeminmoshevilla.com` and that the canonical host matches.
 
-Frequent calendar refresh uses Vercel Cron every 15 minutes. That schedule requires a Vercel plan that allows sub-daily cron jobs. On Hobby, change `vercel.json` to a daily schedule and rely on the live re-check that runs before a request, approval, or payment.
+The committed cron runs once a day because this Vercel account is on Hobby, which only allows daily cron jobs. Booking requests, approvals, and payments still re-check the Airbnb and Vrbo feeds live. If the project is upgraded to Pro, change the schedule in `vercel.json` to `*/15 * * * *` for a 15-minute refresh.
 
 Do not deploy this branch to production until the owner has reviewed the pull request.
 
