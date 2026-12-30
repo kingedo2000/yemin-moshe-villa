@@ -9,10 +9,10 @@ No Supabase project, Stripe account, or email provider is created by this change
 The previous site was a static HTML deploy. After this pull request is merged, the Vercel project must use the Next.js framework.
 
 1. Open the Vercel project for yeminmoshevilla.com.
-2. Set **Framework Preset** to **Next.js**.
+2. Set **Framework Preset** to **Next.js**. `vercel.json` already requests this override for new deployments, but confirm the dashboard is not still pinned to a static/Other preset.
 3. Leave the root directory as the repository root.
 4. Build command: `npm run build` (or the Next.js default).
-5. Output: Next.js default. Do not use a static `out` export.
+5. Output: Next.js default. Do not use a static `out` export, and do not leave Output Directory set to `.` or `public`.
 6. Add the environment variables below for Production and Preview.
 7. Confirm the production domain is `www.yeminmoshevilla.com` and that the canonical host matches.
 
